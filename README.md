@@ -160,9 +160,9 @@ Al finalizar el proceso, se obtiene:
 
 ## Enlaces del proyecto
 
-- **Repositorio GitHub:** [https://github.com/BiancaParra11/Practica_Final_Devops.git]
-- **Docker Hub:** [https://hub.docker.com/r/bianchi11/practica-final-devops]
-- **Aplicación en producción:** [https://practicafinal-devops-klxp.onrender.com/]
+- **Repositorio GitHub:** [Practica_Final_Devops](https://github.com/BiancaParra11/Practica_Final_Devops)
+- **Docker Hub:** [Ver imagen Docker](https://hub.docker.com/r/bianchi11/practica-final-devops)
+- **Aplicación en producción:** [Visitar aplicación](https://practicafinal-devops-klxp.onrender.com/)
 
 ---
 
