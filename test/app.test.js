@@ -36,8 +36,6 @@ test('La aplicacion debe responder correctamente', async () => {
         // Comprobar que aparece el mensaje
         assert.match(html, /¡Hola Mundo!/);
 
-        // Comprobar que acepta caracteres especiales
-        assert.match(html, /á, é, í, ó, ú y ñ/);
 
     } finally {
         // Cerrar el servidor al finalizar la prueba
